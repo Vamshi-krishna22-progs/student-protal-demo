@@ -1,0 +1,7 @@
+Student Name:
+Suc No:
+Halltickt No:
+Mobile No:
+Address:
+Course:
+Collage Name:
